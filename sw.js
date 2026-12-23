@@ -1,5 +1,5 @@
 /* Offline cache for the Vasilisa app */
-const CACHE = 'vasilisa-v7';
+const CACHE = 'vasilisa-v8';
 const ASSETS = ['./', './index.html'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
